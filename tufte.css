@@ -143,6 +143,10 @@ p {
     vertical-align: baseline;
 }
 
+sup {
+    line-height: 0;
+}
+
 /* Chapter Epigraphs */
 div.epigraph {
     margin: 5em 0;
@@ -240,6 +244,11 @@ a:visited {
 /* Sidenotes, margin notes, figures, captions */
 img {
     max-width: 100%;
+    height: auto;
+}
+
+figure.fullwidth img {
+    width: 100%;
 }
 
 .sidenote,

@@ -37,10 +37,15 @@ That means that JavaScript solutions, although often superior to pure CSS, are o
 This project is maintained but not under active development. It is considered essentially feature-complete. Refactoring and new functionality are a very low priority. However, contributions are still welcome to fix bugs or add functionality.
 
 
+Testing
+-
+Tests use [Playwright](https://playwright.dev/) to assert computed CSS properties. `npm install` to set up, `npm test` to run. Fixtures in `tests/` are plain HTML files — open one directly in a browser to inspect a feature in isolation.
+
+
 Deploying
 -
 1. Make changes
-2. From shell, invoke [clean-css-cli](https://github.com/jakubpawlowicz/clean-css-cli): `cleancss -o tufte.min.css tufte.css`
+2. From shell: `npm run build`
 3. Bump version in *package.json*
 4. From shell: `npm publish`
 
